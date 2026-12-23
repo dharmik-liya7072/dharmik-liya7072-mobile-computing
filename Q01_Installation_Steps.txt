@@ -1,0 +1,8 @@
+INSTALLING ANDROID STUDIO AND ANDROID SDK
+1. Go to developer.android.com/studio and download Android Studio.
+2. Run the setup file. Keep "Android Virtual Device" ticked, click Next, then Install.
+3. Open Android Studio and choose "Standard" in the Setup Wizard.
+4. Accept the licences. The wizard downloads the Android SDK.
+5. To add SDK versions: Tools > SDK Manager > SDK Platforms > tick a version > Apply.
+6. In SDK Tools tab, check that Build-Tools, Platform-Tools and Emulator are installed.
+7. Create an emulator: Tools > Device Manager > Create Device > select phone and system image > Finish.
