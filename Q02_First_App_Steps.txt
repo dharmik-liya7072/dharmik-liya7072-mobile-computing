@@ -1,0 +1,8 @@
+WRITING YOUR FIRST ANDROID APP
+1. Open Android Studio > New Project > Empty Views Activity.
+2. Name: MyApp, Package: com.example.myapp, Language: Java > Finish.
+3. Wait for Gradle sync to complete.
+4. app/java/.../MainActivity.java holds the logic.
+   app/res/layout/activity_main.xml holds the design.
+   app/manifests/AndroidManifest.xml holds app settings and permissions.
+5. Select an emulator or phone and click Run.
